@@ -4,41 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Naslov-->
-    <div>Calculator</div>
+    <!-- Title-->
+    <div class="title">Calculator</div>
     <!-- Container-->
     <div class="container">
         <div class="left-side">
-            <div>Safe Mode</div>
+            <div><button class="safe-mode">Safe<br> Mode</button></div>
         </div>
         <div class="right-side">
             <div class="calculator">
                 <div class="display">0</div>
                 
                 <div class="buttons">
+                    <!-- First row -->
                     <button class="btn action" data-action="clear">AC</button>
+                    <button class="btn action" data-action="toggle-sign">+/-</button>
                     <button class="btn operator" data-op="%">%</button>
                     <button class="btn operator" data-op="*">x</button>
-                    <button class="btn operator" data-op="-">-</button>
-                
-                
+                    <!-- Second row -->
                     <button class="btn number" data-value="7">7</button>
                     <button class="btn number" data-value="8">8</button>
                     <button class="btn number" data-value="9">9</button>
-                    <button class="btn operator" data-op="+">+</button>
-                
-                
+                    <button class="btn operator" data-op="-">-</button>
+                    <!-- Third row -->
                     <button class="btn number" data-value="4">4</button>
                     <button class="btn number" data-value="5">5</button>
                     <button class="btn number" data-value="6">6</button>
-                    <button class="btn equal">=</button>
-                
+                    <button class="btn operator" data-op="+">+</button>
+                    <!-- Fourth row -->
                     <button class="btn number" data-value="1">1</button>
                     <button class="btn number" data-value="2">2</button>
                     <button class="btn number" data-value="3">3</button>
+                    <button class="btn equal">=</button>
+                    <!-- Fifth row -->
+                    <button class="btn number zero" data-value="0">0</button>
                     <button class="btn dot" data-value=".">.</button>
                 </div>
             </div>
