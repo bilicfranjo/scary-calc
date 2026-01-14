@@ -25,7 +25,6 @@ body {
     font-size: 36px;
     text-align: center;
     font-weight: 500;
-    text-shadow: 3px 3px black;
 }
 
 .calculator {
@@ -53,11 +52,23 @@ body {
     border-radius: 8px;
     filter: drop-shadow(0 4px 0 #000);
     transition: transform 0.1s ease, filter 0.1s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.safe-mode .mode-state {
+  font-weight: 700;
 }
 
 .safe-mode:active {
     transform: translateY(4px);
     filter: drop-shadow(0 0 0 #000);
+}
+
+.safe-mode.active {
+    background: #2ecc71;
+    color: white;
 }
 
 .right-side {
@@ -104,5 +115,28 @@ body {
 
 .zero {
     grid-column: span 3;
+}
+
+/* Scary overlay */
+
+.scary-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    display: none;
+    place-items: center;
+    z-index: 9999;
+}
+
+.scary-overlay.show {
+    display: grid;
+}
+
+.scary-img {
+    max-width: 110vw;
+    max-height: 110vh;
+    width: auto;
+    height: auto;
+    object-fit: cover;
 }
 
